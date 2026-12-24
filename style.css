@@ -1,0 +1,38 @@
+.container {
+    background-color: lightblue;
+    width: 70%;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+.container1 {
+    background-color: lightblue;
+    width: 70%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+h1 {
+    color: black;
+}
+
+a {
+    margin: 10px;
+    color: blue;
+    text-decoration: none;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+}
