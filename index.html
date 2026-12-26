@@ -1,26 +1,39 @@
+<!DOCTYPE html>
 <html>
 <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>My Portfolio</h1>
-
-    <a href="index.html">My Portfolio</a> |
-    <a href="academic.html">Academic Qualification</a> |
-    <a href="skills.html">Technical Skills</a> |
-    <a href="projects.html">Projects</a>
-
     <div class="container">
-        <img src="myphoto.jpg" alt="my photo">
+        <h1>My Portfolio</h1>
 
-        <p>I am V.Ramya. I am a student interested in
-        technology and programming.</p>
+        <nav>
+            <a href="index.html">My Portfolio</a> |
+            <a href="academic.html">Academic Qualification</a> |
+            <a href="skills.html">Technical Skills</a> |
+            <a href="projects.html">Projects</a>
+        </nav><br>
 
-        <p>I am passionate about learning new skills
-        and developing innovative projects.</p>
+        <img src="myphoto.jpeg" alt="My Photo">
 
-        <p>Welcome to my portfolio !!</p>
+        <h2>V. Ramya</h2>
+
+        <button onclick="welcomeMessage()">Click Here</button><br>
+        <h3>About Me</h3>
+        <button onclick="toggleAbout()" id="btn">Show</button>
+
+        <p id="about" style="display: none;">
+            I am a B.Tech Information Technology student with an interest in
+    programming and web development. I enjoy learning new technologies,
+    improving my technical skills, and working on innovative projects.
+    I am passionate about developing my knowledge and building practical
+    solutions to real-world problems.
+        </p>
+
     </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
